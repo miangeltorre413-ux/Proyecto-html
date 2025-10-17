@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Secundaria</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: url('textura.jpg') repeat;
+            background-size: 200px;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        .image-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .image-container {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .image-container p {
+            margin-top: 15px;
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 20px;
+            border-left: 5px solid #ffc107;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎓 Mi Proyecto de Secundaria</h1>
+        <p>Bienvenidos a mi página web</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>📚 Sobre este Proyecto</h2>
+            <p>
+                Esta es mi primera página web creada como proyecto de secundaria. 
+                Aquí estoy aprendiendo los fundamentos de HTML, CSS y cómo publicar 
+                sitios web en GitHub Pages.
+            </p>
+            <div class="highlight">
+                <strong>💡 ¿Sabías que?</strong> Esta página está alojada de forma gratuita 
+                en GitHub Pages y puede ser vista por cualquier persona en el mundo con acceso a internet.
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🎨 Imágenes del Proyecto</h2>
+            <div class="image-section">
+                <div class="image-container">
+                    <img src="estructura.jpg" alt="Estructura del proyecto">
+                    <p>Estructura de la página web</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🚀 Lo que he aprendido</h2>
+            <p>
+                <strong>HTML:</strong> El lenguaje que estructura el contenido de las páginas web.
+            </p>
+            <p>
+                <strong>CSS:</strong> El lenguaje que da estilo y hace que las páginas se vean bonitas.
+            </p>
+            <p>
+                <strong>GitHub:</strong> Una plataforma para guardar y compartir código, además de publicar páginas web.
+            </p>
+            <p>
+                <strong>GitHub Pages:</strong> Un servicio gratuito que convierte tu código en un sitio web público.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📝 Mis próximos pasos</h2>
+            <p>✅ Crear mi primera página HTML</p>
+            <p>✅ Subirla a GitHub</p>
+            <p>✅ Activar GitHub Pages</p>
+            <p>⏳ Agregar más funcionalidades</p>
+            <p>⏳ Aprender JavaScript</p>
+            <p>⏳ Crear un portafolio completo</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Creado con ❤️ por miangeltorre413-ux</p>
+        <p>© 2024 - Proyecto de Secundaria</p>
+    </footer>
+</body>
+</html>
